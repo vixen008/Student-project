@@ -1,0 +1,16 @@
+{
+  "name": "exam-countdown-timer",
+  "version": "1.0.0",
+  "description": "A simple exam countdown timer for students",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 3000",
+    "dev": "http-server -p 3000 -o"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "keywords": ["countdown", "timer", "exam", "students"],
+  "author": "",
+  "license": "MIT"
+}

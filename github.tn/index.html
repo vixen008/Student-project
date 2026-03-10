@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exam Countdown Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Exam Countdown Timer</h1>
+        <p>Enter your exam date and time to see how much time is remaining!</p>
+        <form id="exam-form">
+            <label for="exam-date">Exam Date:</label>
+            <input type="date" id="exam-date" required>
+            <label for="exam-time">Exam Time:</label>
+            <input type="time" id="exam-time" required>
+            <button type="submit">Start Countdown</button>
+        </form>
+        <div id="countdown" class="hidden">
+            <h2>Time Remaining:</h2>
+            <div id="timer">
+                <div class="time-unit">
+                    <span id="days">0</span>
+                    <span class="label">Days</span>
+                </div>
+                <div class="time-unit">
+                    <span id="hours">0</span>
+                    <span class="label">Hours</span>
+                </div>
+                <div class="time-unit">
+                    <span id="minutes">0</span>
+                    <span class="label">Minutes</span>
+                </div>
+                <div class="time-unit">
+                    <span id="seconds">0</span>
+                    <span class="label">Seconds</span>
+                </div>
+            </div>
+            <p id="message"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
